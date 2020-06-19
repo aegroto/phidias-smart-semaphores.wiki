@@ -19,5 +19,8 @@ Randomly spawns cars in a given location. It's used to generate a car flow.
 ### Road state updater
 Sends a signal to every roadpoint, telling to run its update loop. Signals semaphores to change their state as well.
 
+### Congestion sensors updater
+Periodically sends a signal to the main agent, at randomly varying intervals of time, with detection of low traffic or congestion on a given roadpoint. It's useful only if used on semaphores to change their behaviour.
+
 
 
