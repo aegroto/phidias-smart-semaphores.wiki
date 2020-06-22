@@ -31,12 +31,22 @@ ___
 `simulate_with_sensors(STATE_UPDATE_TIME_INTERVAL, SEM_STATE_CHANGE_TICKS, CAR_SPAWN_INTERVAL, CAR_SPAWN_PROBABILITY, SIMULATION_TIME, MIN_SENSORS_DETECT_TIME_INTERVAL, MAX_SENSORS_DETECT_TIME_INTERVAL, CONGESTION_LEVEL)`:
 
 
-use simulate(CONGESTION_LEVEL), where CONGESTION_LEVEL is a floating point number in the interval [0, 1], indicating the probability that a sensor detects congestion on any of the crossroads. It's possible to stop the simulation while freezing the agents and their knowledge bases at their current state using stop(). The simulation stops automatically after 60 seconds.
+STATE_UPDATE_TIME_INTERVAL: Same as above
 
-By default, the road state is updated every 0.3 seconds. Semaphores change their state every 10 ticks (3 seconds).
+SEM_STATE_CHANGE_TICKS: Same as above
 
-Every 0.1 seconds, there's a 15% probability that a car spawns at A.
+CAR_SPAWN_INTERVAL: Same as above
 
-The congestion sensors activate on a interval between 2 and 5 seconds. The time interval is randomized each time. For safety reasons, when they're initialized, they always suppose that both semaphores are congested. 
+CAR_SPAWN_PROBABILITY: Same as above
+
+SIMULATION_TIME: Same as above
+
+MIN_SENSORS_DETECT_TIME_INTERVAL: Minimum time between each congestion detection (float, in seconds)
+
+MAX_SENSORS_DETECT_TIME_INTERVAL: Maximum time between each congestion detection (float, in seconds)
+
+CONGESTION_LEVEL: Probability that a crossroad results congested (float, between 0 and 1)
+
+For safety reasons, when they're initialized, congestion sensors always suppose that both crossroads are congested. After every detection, the next one will  
 
 ### Experimental results
