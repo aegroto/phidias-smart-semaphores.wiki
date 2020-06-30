@@ -50,30 +50,4 @@ For safety reasons, when they're initialized, congestion sensors always suppose 
 
 ### Experimental results
 
-simulate_with_sensors(0.2, 50, 0.1, 0.2, 60, 2.0, 5.0, 0.2)
-
-1) Cars extracted from B: 116
-2) Cars extracted from B: 99
-3) Cars extracted from B: 128
-4) Cars extracted from B: 125
-
-simulate_with_sensors(0.2, 50, 0.1, 0.2, 60, 2.0, 5.0, 0.5)
-
-1) Cars extracted from B: 95
-2) Cars extracted from B: 124
-3) Cars extracted from B: 108
-4) Cars extracted from B: 132
-
-simulate_with_sensors(0.2, 50, 0.1, 0.2, 60, 2.0, 5.0, 0.8)
-
-1) Cars extracted from B: 91
-2) Cars extracted from B: 88
-3) Cars extracted from B: 114
-4) Cars extracted from B: 116
-
-simulate_without_sensors(0.2, 50, 0.1, 0.2, 60)
-
-1) Cars extracted from B: 106
-2) Cars extracted from B: 107
-3) Cars extracted from B: 97
-4) Cars extracted from B: 116
+To be updated
